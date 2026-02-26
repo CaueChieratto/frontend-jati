@@ -1,0 +1,99 @@
+.backdrop,
+.backdrop_error {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.8);
+  z-index: 9999999;
+}
+
+.backdrop_error {
+  backdrop-filter: blur(100px);
+}
+
+.modal,
+.modal_tabela {
+  background: #fff;
+  position: relative;
+}
+
+.modal {
+  height: 150px;
+  padding: 10px 16px 16px;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  width: 34.723%;
+}
+
+.modal_tabela {
+  height: 340px;
+  width: 35.278%;
+  padding: 20px 20px 0 20px;
+  border-radius: 20px;
+  overflow-y: scroll;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 1);
+  transform: scale(0);
+  animation: grow 0.8s forwards;
+}
+
+@keyframes grow {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.modal_tabela::-webkit-scrollbar {
+  width: 8px;
+}
+
+.modal_tabela::-webkit-scrollbar-track {
+  background: white;
+  border-top-right-radius: 25px;
+  border-bottom-right-radius: 25px;
+  margin: 30px;
+}
+
+.modal_tabela::-webkit-scrollbar-thumb {
+  background-color: rgba(22, 24, 22, 0.8);
+  border-radius: 20px;
+}
+
+@media (max-width: 1024px) {
+  .modal {
+    width: 48.829%;
+  }
+
+  .modal_tabela {
+    width: 49.61%;
+  }
+}
+
+@media (max-width: 768px) {
+  .modal {
+    height: 170px;
+  }
+
+  .modal_tabela {
+    width: 66.147%;
+  }
+}
+
+@media (max-width: 425px) {
+  .modal {
+    width: 85%;
+    height: 150px;
+  }
+
+  .modal_tabela {
+    width: 84.709%;
+    padding: 15px 8px 0 15px;
+  }
+}

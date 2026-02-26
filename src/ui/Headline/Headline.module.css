@@ -1,0 +1,14 @@
+.head,
+.foot {
+  color: white;
+  padding: 0 10px;
+}
+
+.head {
+  font: bold var(--xlarge) var(--font_family);
+  text-transform: uppercase;
+}
+
+.foot {
+  font: 400 var(--medium) var(--font_family);
+}

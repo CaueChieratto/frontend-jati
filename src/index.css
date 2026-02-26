@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap");
+
+:root {
+  --display: 40px/48px;
+  --xxlarge: 32px/40px;
+  --xlarge: 24px/32px;
+  --mlarge: 20px/28px;
+  --large: 18px/26px;
+  --medium: 16px/24px;
+  --medium_button: 16px/24px;
+  --small: 14px/20px;
+  --xsmall: 12px/18px;
+  --mini: 10px/16px;
+
+  --font_family: "DM Sans", sans-serif;
+  --font_produto: "Bebas Neue", sans-serif;
+  --text_color: #191b23;
+  --background: #0080001a;
+  --red: #ff4d4d;
+  --green: #66b366;
+  --green_tabela: #53a677;
+  --blue_tabela: #0770b5;
+  --brown_tabela: #856d57;
+  --light_green_tabela: #aadfba;
+  --light_blue_tabela: #86c4e8;
+  --light_brown_tabela: #ddd3c9;
+}
+
+#root {
+  background-color: var(--background);
+  min-height: 100dvh;
+  position: relative;
+}
+
+body::-webkit-scrollbar {
+  width: 6px;
+}
+
+body::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: #161816cc;
+  border-radius: 20px;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --xlarge: 18px/26px;
+  }
+}
+
+@media (max-width: 425px) {
+  :root {
+    --xlarge: 16px/24px;
+    --mlarge: 16px/24px;
+    --large: 14px/16px;
+    --medium: 12px/18px;
+    --xsmall: 8px/14px;
+  }
+}
+
+@media (max-width: 320px) {
+  :root {
+    --xlarge: 14px/22px;
+    --large: 12px/14px;
+    --small: 10px/16px;
+  }
+}

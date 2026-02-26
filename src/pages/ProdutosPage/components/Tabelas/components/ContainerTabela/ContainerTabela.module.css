@@ -1,0 +1,15 @@
+.container_tabela {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.container_tabela_grande {
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+}
+
+.container_tabela,
+.container_tabela_grande {
+  display: grid;
+  justify-items: center;
+  align-items: center;
+  height: 50px;
+}

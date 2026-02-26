@@ -1,0 +1,59 @@
+.container_card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+}
+
+.linha_name {
+  font: 700 var(--large) var(--font_family);
+  color: var(--text_color);
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.linha_image {
+  width: 250px;
+  cursor: pointer;
+}
+
+.container_buttons {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.description {
+  color: var(--text_color);
+  font: 700 var(--small) var(--font_family);
+  margin-top: 10px;
+  text-align: center;
+}
+
+@media (max-width: 425px) {
+  .linha_image {
+    width: 180px;
+  }
+
+  .container_buttons {
+    gap: 4px;
+  }
+}
+
+@media (max-width: 375px) {
+  .linha_image {
+    width: 150px;
+  }
+
+  .container_buttons {
+    gap: 2px;
+  }
+}
+
+@media (max-width: 320px) {
+  .linha_image {
+    width: 135px;
+  }
+}

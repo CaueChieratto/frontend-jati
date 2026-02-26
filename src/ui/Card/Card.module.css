@@ -1,0 +1,104 @@
+.card,
+.card_static {
+  background-color: #fff;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.card:hover,
+.card_static:hover {
+  box-shadow: 0px 0px 20px 0px rgba(0, 53, 0, 0.4);
+  transition: 0.2s;
+  transform: scale(1.01);
+}
+
+.card {
+  max-width: 250px;
+  min-height: 300px;
+}
+
+.card_static {
+  max-width: 240px;
+  max-height: 280px;
+}
+
+.card_produto {
+  background-color: #fff;
+  min-height: 390px;
+  max-width: 200px;
+  border-radius: 8px;
+  padding: 30px;
+  cursor: pointer;
+}
+
+.card_produto:hover {
+  box-shadow: 0px 0px 20px 0px rgba(0, 53, 0, 0.4);
+  transition: 0.3s;
+  transform: scale(1.05);
+}
+
+.card_produto:active {
+  transform: scale(0.95);
+  box-shadow: 0px 0px 10px 0px rgba(0, 53, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+  .card_produto {
+    max-width: 175px;
+  }
+}
+
+@media (max-width: 425px) {
+  .card {
+    min-width: 170px;
+    min-height: 230px;
+    padding: 15px;
+  }
+
+  .card_static {
+    max-width: 165px;
+    padding: 7px 15px;
+  }
+
+  .card_produto {
+    padding: 25px;
+    max-width: 145px;
+  }
+}
+
+@media (max-width: 375px) {
+  .card {
+    min-width: 155px;
+    min-height: 200px;
+    padding: 10px;
+  }
+
+  .card_static {
+    max-width: 150px;
+    max-height: 205px;
+    padding: 10px;
+  }
+
+  .card_produto {
+    max-width: 130px;
+    padding: 20px;
+    min-height: 325px;
+  }
+}
+
+@media (max-width: 320px) {
+  .card {
+    min-width: 140px;
+    padding: 10px 5px;
+  }
+
+  .card_static {
+    max-width: 125px;
+    max-height: 175px;
+  }
+
+  .card_produto {
+    max-width: 125px;
+    padding: 10px;
+  }
+}

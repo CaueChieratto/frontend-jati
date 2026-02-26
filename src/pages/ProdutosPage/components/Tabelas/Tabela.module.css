@@ -1,0 +1,29 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+}
+
+.pn {
+  border: 1px solid #42454a;
+  font: 400 var(--mlarge) var(--font_family);
+  padding: 10px 10px 10px 15px;
+  border-top-right-radius: 40px;
+  width: 100px;
+}
+
+.pn,
+.title_tabela {
+  color: #fff;
+}
+
+.tabela {
+  border: 1px solid #42454a;
+}
+
+@media (max-width: 425px) {
+  .pn {
+    width: 75px;
+  }
+}

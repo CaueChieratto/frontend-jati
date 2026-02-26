@@ -1,0 +1,83 @@
+.container_icons {
+  position: relative;
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  gap: 20px;
+}
+
+.icons {
+  border-radius: 100%;
+  padding: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.alert {
+  position: absolute;
+  cursor: pointer;
+  z-index: 9999999;
+  right: 70px;
+}
+
+.hidden {
+  visibility: hidden;
+  width: 180px;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  border-radius: 5px;
+  font: var(--xsmall) var(--font_family);
+  padding: 6px 5px;
+  position: absolute;
+  bottom: 120%; /* Position above the icon */
+  left: 48%;
+  margin-left: -100px; /* Center the tooltip-aviso*/
+  opacity: 0;
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease,
+    visibility 0s linear 0.3s;
+}
+
+.hidden::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 52%;
+  margin-left: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: #333 transparent transparent transparent;
+}
+
+.alert:hover .hidden {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease,
+    visibility 0s;
+}
+
+@media (max-width: 425px) {
+  .container_icons {
+    justify-content: normal;
+    padding-left: 20px;
+  }
+
+  .alert {
+    right: 20px;
+  }
+
+  .hidden {
+    width: 120px;
+  }
+
+  .hidden::after {
+    left: 76%;
+  }
+}

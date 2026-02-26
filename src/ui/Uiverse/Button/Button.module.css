@@ -1,0 +1,88 @@
+.button {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  font: 700 var(--xsmall) var(--font_family);
+  box-shadow: 0px 2px 6px 0px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  cursor: pointer;
+  border: 1px solid var(--green_tabela);
+  transition: all 0.3s ease-in-out;
+}
+
+.button:after {
+  content: " ";
+  width: 0%;
+  height: 100%;
+  position: absolute;
+  transition: all 0.4s ease-in-out;
+  right: 0;
+}
+
+.button:hover::after {
+  right: auto;
+  left: 0;
+  width: 100%;
+}
+
+.text {
+  text-align: center;
+  text-decoration: none;
+  width: 100%;
+  padding: 6px;
+  color: var(--green_tabela);
+  z-index: 20;
+  transition: all 0.3s ease-in-out;
+}
+
+.outline {
+  background: white;
+}
+
+.outline::after {
+  background: var(--green_tabela);
+}
+
+.outline .text {
+  color: var(--green_tabela);
+}
+
+.outline:hover .text {
+  color: white;
+}
+
+.filled {
+  background: var(--green_tabela);
+}
+
+.filled::after {
+  background: white;
+}
+
+.filled .text {
+  color: white;
+}
+
+.filled:hover .text {
+  color: var(--green_tabela);
+}
+
+@media (max-width: 425px) {
+  .text {
+    padding: 8px;
+  }
+}
+
+@media (max-width: 375px) {
+  .text {
+    padding: 6px;
+  }
+}
+
+@media (max-width: 320px) {
+  .text {
+    padding: 2px;
+  }
+}

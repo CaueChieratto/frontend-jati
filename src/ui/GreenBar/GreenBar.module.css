@@ -1,0 +1,8 @@
+.green_bar {
+  width: 100%;
+  padding: 10px 0;
+  background-color: var(--green);
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
